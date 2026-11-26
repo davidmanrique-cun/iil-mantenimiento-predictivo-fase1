@@ -1,0 +1,22 @@
+{
+  "clasificacion_random_forest": {
+    "accuracy": 0.966,
+    "f1_ponderado": 0.962,
+    "f1_macro": 0.901
+  },
+  "isolation_forest_binario": {
+    "f1": 0.837
+  },
+  "rul": {
+    "mae_h": 3.73,
+    "rmse_h": 5.88,
+    "r2": 0.993
+  },
+  "maquinas_prueba": [
+    "M15",
+    "M17",
+    "M01",
+    "M09"
+  ],
+  "semilla": 42
+}

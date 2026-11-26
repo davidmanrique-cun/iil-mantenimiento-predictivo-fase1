@@ -1,0 +1,4 @@
+modelo,precision,recall,f1_ponderado,f1_macro,desv_f1
+Random Forest,0.96,0.96,0.955,0.891,0.01
+XGBoost,0.957,0.958,0.953,0.888,0.009
+SVM,0.917,0.906,0.911,0.813,0.018
